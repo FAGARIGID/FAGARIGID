@@ -97,11 +97,9 @@ The name KORODOI was introduced by Abdul Aziz, and it immediately caught my inte
 
 
 
-
-
 # Acknowledgments — FAGARIGID
 
-Halaman ucapan terima kasih ini disusun sebagai bentuk apresiasi atas doa, bimbingan, kesabaran, dan ilmu yang telah membentuk perjalanan **Muhammad Faridz Maulana (FAGARIGID)**—dari masa kecil, bangku sekolah, organisasi, hingga perkuliahan Teknik Informatika di Universitas Islam Sumatera Barat.
+Halaman ucapan terima kasih ini disusun sebagai bentuk apresiasi atas doa, bimbingan, kesabaran, dan ilmu yang telah membentuk perjalanan **Muhammad Faridz Maulana (FAGARIGID)**—dari masa kecil, bangku sekolah, organisasi, persahabatan, hingga perkuliahan Teknik Informatika di Universitas Islam Sumatera Barat.
 
 ---
 
@@ -160,9 +158,20 @@ Terima kasih atas ilmu, ketulusan mengajar, serta arahan akademik yang sangat be
 
 ---
 
-## 5. Teman & Sahabat
-Terima kasih kepada seluruh teman, sahabat, dan rekan seperjuangan yang tidak dapat disebutkan satu per satu—setiap diskusi, tawa, dan bantuan kecil menjadi bagian penting dari cerita ini.
+## 5. Teman & Sahabat Seperjuangan
+
+### Lingkaran Terdekat Sejak SMP
+Apresiasi khusus untuk sahabat yang tumbuh bersama sejak masa SMP hingga sekarang—dari kerja bareng, main **Growtopia**, sampai ikut menopang pencapaian nyata seperti **2 unit motor**, **laptop**, dan kehidupan sehari-hari yang lebih stabil:
+
+| Nama | Perjalanan & Apresiasi |
+| :--- | :--- |
+| **Harbet** | Sahabat sejak SMP; rekan kerja dan mabar Growtopia yang ikut menguatkan langkah hingga kehidupan lebih stabil |
+| **Joe** | Sahabat sejak SMP; partner diskusi, kerja, dan perjalanan Growtopia hingga terwujudnya aset seperti motor dan laptop |
+| **Rianiman** | Sahabat sejak SMP; teman seperjuangan dalam kerja, game, dan ritme kehidupan sehari-hari |
+
+### Teman-Teman Lainnya
+Terima kasih juga kepada seluruh teman, sahabat, dan rekan seperjuangan yang tidak dapat disebutkan satu per satu—setiap obrolan, tawa, dan bantuan kecil tetap menjadi bagian penting dari perjalanan ini.
 
 ---
 
-> *"Setiap baris kode dan pencapaian hari ini berdiri di atas doa orang tua serta ilmu dari mereka yang pernah mengajar dengan tulus."*
+> *"Setiap baris kode dan pencapaian hari ini berdiri di atas doa orang tua, ilmu para guru dan dosen, serta persahabatan yang bertahan dari bangku sekolah sampai kehidupan nyata."*
