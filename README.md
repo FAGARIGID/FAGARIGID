@@ -8,14 +8,13 @@
 # 👾 HELLO, WELCOME TO MY WORLD! FAGARIGID.EXE
 
 [🌐 LIVE DEMO — VISIT MY WEBSITE](https://fagarigid-exe.vercel.app)
-
-</div>
+---
 **I'm FAGARIGID — Muhammad Faridz Maulana**
 
 *Developer • Programmer • Entrepreneur*
 
 > Learning, coding, and building something meaningful.
-
+</div>
 ---
 
 ## 👤 ABOUT ME
