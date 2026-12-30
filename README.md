@@ -15,7 +15,11 @@
 
 ## ⌨️ MY SKILLS
 
-**Typing Speed**
+| Skill / Metrik | Detail & Kecepatan | Keterangan |
+| :--- | :--- | :--- |
+| **Typing Speed** | `95 – 105+ WPM` | Akurasi tinggi, efisien dalam penulisan kode |
+| **Utama** | Backend & Web Architecture | Fokus pada performa, keamanan, dan fungsionalitas |
+| **Metodologi** | Agile, Clean Code, Modular | Struktur terorganisir untuk skalabilitas |
 
 - Keyboard Typing: `90–105+ WPM`
 
