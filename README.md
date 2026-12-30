@@ -5,13 +5,11 @@
 
 <div align="center">
 
-# 👾 FAGARIGID.EXE
+# 👾 HELLO, WELCOME TO MY WORLD! FAGARIGID.EXE
 
 [🌐 LIVE DEMO — VISIT MY WEBSITE](https://fagarigid-exe.vercel.app)
 
 </div>
-# 👾 HELLO, WELCOME TO MY WORLD!
-
 **I'm FAGARIGID — Muhammad Faridz Maulana**
 
 *Developer • Programmer • Entrepreneur*
