@@ -41,7 +41,9 @@
 - CodeIgniter 3 (CI3)
 
 ---
-
+<div align="center">
+  <img src="./bahasa.png" width="100%" alt="FAGARIGID - Muhammad Faridz Maulana"/>
+</div>
 ## 🚀 WHAT CAN I DO?
 
 - Website Development
