@@ -52,8 +52,9 @@
 - Backend Development
 - Database Integration
 - Building and Developing Digital Projects
-
 ---
+## IAM FOCUS AT
+[LARAVEL,PHP]
 
 ## 🖤 ABOUT MY WORLD
 
