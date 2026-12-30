@@ -1,68 +1,95 @@
+```html
 <div align="center">
   <img src="./Fagarigid Error_ Hooded Hacker Glitch.png" width="100%" alt="FAGARIGID - Muhammad Faridz Maulana"/>
 </div>
+```
 
 ---
 
 # 👾 HELLO, WELCOME TO MY WORLD!
 
 **I'm FAGARIGID — Muhammad Faridz Maulana**
-*Developer • Programmer — PT KORODOI (`KD`)*
 
-> Welcome TO MY WORLD.
+*Developer • Programmer • Entrepreneur*
 
----
-
-## ⌨️ MY SKILLS
-
-| Skill / Metrik | Detail & Kecepatan | Keterangan |
-| :--- | :--- | :--- |
-| **Typing Speed** | `95 – 105+ WPM` | Akurasi tinggi, efisien dalam penulisan kode |
-| **Utama** | Backend & Web Architecture | Fokus pada performa, keamanan, dan fungsionalitas |
-| **Metodologi** | Agile, Clean Code, Modular | Struktur terorganisir untuk skalabilitas |
+> Learning, coding, and building something meaningful.
 
 ---
 
-<div align="center">
+## 👤 ABOUT ME
 
-### 💻 PROGRAMMING LANGUAGES
-`PHP` &nbsp;•&nbsp; `Python` &nbsp;•&nbsp; `Lua` &nbsp;•&nbsp; `Java`
-
-### ⚙️ FRAMEWORKS
-`Laravel` &nbsp;•&nbsp; `CodeIgniter 3 (CI3)`
-
-### 🌐 HOSTING & DEPLOYMENT
-`Vercel` &nbsp;•&nbsp; `InfinityFree` &nbsp;•&nbsp; `GitHub Pages / Actions`
-
-</div>
+| Information | Details |
+|:---|:---|
+| Full Name | Muhammad Faridz Maulana |
+| Nickname | FAGARIGID |
+| Birth | Batam, 27 December 2003 |
+| University | Universitas Islam Sumatera Barat |
+| Major | S1 Teknik Informatika |
+| Current Status | Student & Business Builder |
 
 ---
-<div align="center">
-  <img src="./bahasa.png" width="100%" alt="FAGARIGID - Muhammad Faridz Maulana"/>
-</div>
 
-## 🚀 WHAT CAN I DO?
+## 🎓 EDUCATION
 
-| Kapabilitas / Layanan | Deskripsi Solusi | Output Utama |
-| :--- | :--- | :--- |
-| **Website Development** | Pembuatan website responsif & fungsional | Landing page, Company Profile, Web Portofolio |
-| **Web Application Development** | Aplikasi berbasis web dengan alur kerja kompleks | Sistem Informasi, Dasbor Manajemen |
-| **Backend Development** | Perancangan logika server, routing, & API | RESTful API, Integrasi Layanan |
-| **Database Integration** | Pengolahan, optimasi, dan relasi basis data | MySQL, PostgreSQL, Query Optimization |
-| **Digital Projects** | Membangun & mengembangkan produk digital | Solusi *end-to-end* dari konsep ke produksi |
+| Level | Institution |
+|:---|:---|
+| Kindergarten | TK Hang Tuah, Batam |
+| Elementary | SD Negeri 005 Lubuk Baja, Batam |
+| Junior High | SMP Al-Azhar, Batam |
+| Junior High | SMP Angkasa Lanud Sutan Sjahrir, Padang |
+| Senior High | MAN 3 Kota Padang |
+| University | Universitas Islam Sumatera Barat |
+
+---
+
+## 💻 TECHNICAL SKILLS
+
+| Category | Technologies |
+|:---|:---|
+| Programming | PHP, Python, Lua, Java |
+| Frameworks | Laravel, CodeIgniter 3 |
+| Hosting | Vercel, InfinityFree, GitHub |
+| Typing Speed | 95–105+ WPM |
+| Development | Backend, Web Development, Database |
+
+---
+
+## 🚀 WHAT I BUILD
+
+- Website Development
+- Web Application Development
+- Backend Development
+- Database Integration
+- Digital Product Development
+
+---
+
+## 🏢 BUSINESS & ENTREPRENEURSHIP
+
+**PT KORODOI (KD)**
+
+Currently starting a business venture together with my partner, **Abdul Aziz**.
+
+The name KORODOI was introduced by Abdul Aziz, and it immediately caught my interest. Together, we are beginning to build this business venture.
+
+*Starting small, dreaming big, building the future.*
 
 ---
 
 ## 🎯 CORE FOCUS
-```ini
-[ LARAVEL • PHP • WEB ARCHITECTURE ]
+
+`PHP` • `LARAVEL` • `WEB DEVELOPMENT` • `BACKEND`
+
+---
+
+<div align="center">
 
 ## 🖤 ABOUT MY WORLD
 
-**Learning • Coding • Creating • Exploring**
+**LEARNING • CODING • CREATING • EXPLORING**
 
 `THINK DIFFERENTLY. CODE DIFFERENTLY.`
 
 **FAGARIGID.exe — SYSTEM ONLINE.**
-```
 
+</div>
