@@ -21,8 +21,6 @@
 | **Utama** | Backend & Web Architecture | Fokus pada performa, keamanan, dan fungsionalitas |
 | **Metodologi** | Agile, Clean Code, Modular | Struktur terorganisir untuk skalabilitas |
 
-- Keyboard Typing: `90–105+ WPM`
-
 ---
 
 <div align="center">
