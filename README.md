@@ -3,7 +3,13 @@
   <img src="./Fagarigid Error_ Hooded Hacker Glitch.png" width="100%" alt="FAGARIGID - Muhammad Faridz Maulana"/>
 </div>
 
+<div align="center">
 
+# 👾 FAGARIGID.EXE
+
+[🌐 LIVE DEMO — VISIT MY WEBSITE](https://fagarigid-exe.vercel.app)
+
+</div>
 ---
 
 # 👾 HELLO, WELCOME TO MY WORLD!
