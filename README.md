@@ -7,6 +7,7 @@
 # 👾 HELLO, WELCOME TO MY WORLD!
 
 **I'm FAGARIGID — Muhammad Faridz Maulana**
+*Developer • Programmer — PT KORODOI (`KD`)*
 
 > Welcome TO MY WORLD.
 
@@ -49,14 +50,19 @@
 
 ## 🚀 WHAT CAN I DO?
 
-- Website Development
-- Web Application Development
-- Backend Development
-- Database Integration
-- Building and Developing Digital Projects
+| Kapabilitas / Layanan | Deskripsi Solusi | Output Utama |
+| :--- | :--- | :--- |
+| **Website Development** | Pembuatan website responsif & fungsional | Landing page, Company Profile, Web Portofolio |
+| **Web Application Development** | Aplikasi berbasis web dengan alur kerja kompleks | Sistem Informasi, Dasbor Manajemen |
+| **Backend Development** | Perancangan logika server, routing, & API | RESTful API, Integrasi Layanan |
+| **Database Integration** | Pengolahan, optimasi, dan relasi basis data | MySQL, PostgreSQL, Query Optimization |
+| **Digital Projects** | Membangun & mengembangkan produk digital | Solusi *end-to-end* dari konsep ke produksi |
+
 ---
-## SO ? IAM FOCUS AT
-[LARAVEL,PHP]
+
+## 🎯 CORE FOCUS
+```ini
+[ LARAVEL • PHP • WEB ARCHITECTURE ]
 
 ## 🖤 ABOUT MY WORLD
 
