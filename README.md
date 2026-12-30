@@ -14,7 +14,7 @@
 
 **Typing Speed**
 
-- Keyboard Typing: `90–105 WPM`
+- Keyboard Typing: `90–105+ WPM`
 
 ---
 
