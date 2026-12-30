@@ -12,8 +12,7 @@
 **I'm FAGARIGID — Muhammad Faridz Maulana**
 
 *Developer • Programmer • Entrepreneur*
-
-> Learning, coding, and building something meaningful.
+Learning, coding, and building something meaningful.
 </div>
 ---
 
