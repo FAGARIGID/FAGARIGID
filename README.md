@@ -2,6 +2,8 @@
   <img src="./Fagarigid Error_ Hooded Hacker Glitch.png" width="100%" alt="FAGARIGID - Muhammad Faridz Maulana"/>
 </div>
 
+---
+
 # 👾 HELLO, WELCOME TO MY WORLD!
 
 **I'm FAGARIGID — Muhammad Faridz Maulana**
