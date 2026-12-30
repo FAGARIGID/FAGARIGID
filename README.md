@@ -71,3 +71,19 @@
 `THINK DIFFERENTLY. CODE DIFFERENTLY.`
 
 **FAGARIGID.exe — SYSTEM ONLINE.**
+```
+
+## 🛠️ TECH STACK & CAPABILITIES
+
+<div align="center">
+
+### 💻 PROGRAMMING LANGUAGES
+`PHP` &nbsp;•&nbsp; `Python` &nbsp;•&nbsp; `Lua` &nbsp;•&nbsp; `Java`
+
+### ⚙️ FRAMEWORKS
+`Laravel` &nbsp;•&nbsp; `CodeIgniter 3 (CI3)`
+
+### 🌐 HOSTING & DEPLOYMENT
+`Vercel` &nbsp;•&nbsp; `InfinityFree` &nbsp;•&nbsp; `GitHub Pages / Actions`
+
+</div>
